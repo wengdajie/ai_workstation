@@ -1,6 +1,6 @@
 # 功能界面预览
 
-当前版本：2026.10.27.1。截图来自实际界面，商品和任务内容为演示数据，不代表真实模型生成质量。
+首页与 12 个工具的截图来自 2026.12.20，使用离线示例配置。末尾的自定义接口和时间线截图来自较早版本，仅供操作参考。
 
 [返回功能说明](../README.md)
 
@@ -46,12 +46,6 @@
 
 ![批量抠图](screenshots/view-matting.png)
 
-<a id="view-custom-psd"></a>
-
-## 批量定制套图
-
-![批量定制套图](screenshots/view-custom-psd.png)
-
 <a id="view-alphabet"></a>
 
 ## AI 风格化字母
@@ -66,9 +60,9 @@
 
 <a id="view-storyboard"></a>
 
-## 视频分镜制作
+## 视频工作台
 
-![视频分镜制作](screenshots/view-storyboard.png)
+![视频工作台](screenshots/view-storyboard.png)
 
 <a id="view-podbg"></a>
 
